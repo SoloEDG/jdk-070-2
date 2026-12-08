@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "parcel:check": "node --experimental-strip-types scripts/parcel-check.ts"
   },
   "dependencies": {
     "react": "^19.2.0",
